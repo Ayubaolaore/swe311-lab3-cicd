@@ -1,10 +1,12 @@
 name: Node.js CI
 
 on:
+  push:
+    branches:
+      - main
   pull_request:
     branches:
       - main
-
 jobs:
   quality-check:
     runs-on: ubuntu-latest
